@@ -8,7 +8,7 @@ Neko를 사용하는 레프트 4 데드 2에서 팀원 HUD를 추가로 표시�
 
 [로컬 인원수 수정 모드](https://github.com/Hu-Myo/L4D2-Outbreak-Experience-Local-Coop-Slots-Neko)와 함께 사용하면 확인된 클라이언트에서 레포데 1 캠페인에 추가된 레포데 2 생존자의 초상화가 각 캐릭터에 맞게 표시됩니다.
 
-호스트가 [확장 로비 슬롯](https://github.com/Hu-Myo/L4D2-Outbreak-Experience-Extended-Lobby-Slots-Neko)도 함께 설치하면 로비에서 2~8명 정원과 캐릭터를 선택할 수 있습니다. 로컬 인원수 수정 모드가 이 구성을 맵에 적용하고, 추가 생존자 HUD를 설치한 플레이어는 게임 화면에서 추가 팀원 카드를 볼 수 있습니다.
+[확장 로비 슬롯](https://github.com/Hu-Myo/L4D2-Outbreak-Experience-Extended-Lobby-Slots-Neko)을 설치한 호스트가 협동 로비의 서버 유형을 **로컬 서버**로, 공개 범위를 **친구 전용** 또는 **비공개**로 설정하면 게임 시작 전에 로비에서 `+`와 `-`로 정원을 2~8명으로 바로 조절할 수 있습니다. 캐릭터도 로비에서 선택할 수 있습니다. 로컬 인원수 수정 모드가 이 구성을 맵에 적용하고, 추가 생존자 HUD를 설치한 플레이어는 게임 화면에서 추가 팀원 카드를 볼 수 있습니다.
 
 [한국어 변경 사항](CHANGELOG.ko.md) · [English patch notes](CHANGELOG.md)
 

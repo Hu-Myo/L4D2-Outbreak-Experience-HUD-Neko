@@ -8,7 +8,7 @@ Extra teammate HUD cards for Left 4 Dead 2 with Neko. Version **0.1.29** adds a 
 
 The plugin supports [Local Co-op Slots](https://github.com/Hu-Myo/L4D2-Outbreak-Experience-Local-Coop-Slots-Neko), including portraits for L4D2 survivors added to L4D1 campaigns on verified clients.
 
-For the full lobby-to-HUD setup, the host can also install [Extended Lobby Slots](https://github.com/Hu-Myo/L4D2-Outbreak-Experience-Extended-Lobby-Slots-Neko). It sets the 2–8 player capacity and character selections in the lobby. Local Co-op Slots applies that roster in the campaign, and Extra Survivor HUD displays cards for the additional teammates on clients that install it.
+With [Extended Lobby Slots](https://github.com/Hu-Myo/L4D2-Outbreak-Experience-Extended-Lobby-Slots-Neko) installed, the host of a friends-only or private co-op lobby using **Local Server** can use `+` and `-` directly in the lobby to set the capacity to 2–8 players before starting the game. Players can also choose their characters in the lobby. Local Co-op Slots applies that roster in the campaign, and Extra Survivor HUD displays cards for the additional teammates on clients that install it.
 
 [Patch notes](CHANGELOG.md) · [한국어 변경 사항](CHANGELOG.ko.md)
 
