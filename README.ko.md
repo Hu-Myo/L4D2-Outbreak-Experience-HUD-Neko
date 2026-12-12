@@ -112,11 +112,11 @@ Windows용 레프트 4 데드 2와 지원되는 Neko 설치 환경이 필요합�
 
 ### 표시 예시
 
-아래는 커스텀 HUD와 Neko 모델을 사용하는 참고 스크린샷입니다. 그림은 설치된 애드온에서 제공하므로 사용자 환경에 따라 다르게 보일 수 있습니다. 이전 버전에서 찍은 화면입니다. L4D2 이미지는 표시 참고용이며 0.1.16의 모든 상태를 별도로 검증했다는 뜻은 아닙니다.
+아래는 커스텀 HUD와 Neko 모델을 사용하는 참고 스크린샷입니다. 그림은 설치된 애드온에서 제공하므로 사용자 환경에 따라 다르게 보일 수 있습니다. L4D1 In-game HUD 예시 두 장은 0.1.34에서 촬영했으며, 그 외 예시는 이전 버전에서 촬영했습니다. L4D2 이미지는 표시 참고용이며 0.1.16의 모든 상태를 별도로 검증했다는 뜻은 아닙니다.
 
 **L4D1 참고 화면에 사용한 커스텀 HUD**
 
-0.1.16의 L4D1 **In-game HUD** 참고 화면은 [L4D1 Hud Only In L4D1 Official Campaigns](https://steamcommunity.com/sharedfiles/filedetails/?id=3734687754)를 별도로 설치하고, 팀원 패널을 60%로 축소한 개인 커스텀 HUD를 사용한 모습입니다. 해당 모드는 tomaz의 [L4D1 HUD+](https://steamcommunity.com/sharedfiles/filedetails/?id=2987439394)를 기반 원본으로 안내하며, 그 원본은 Urik의 L4D1 HUD 작업을 바탕으로 합니다.
+0.1.34의 L4D1 **In-game HUD** 참고 화면은 [L4D1 Hud Only In L4D1 Official Campaigns](https://steamcommunity.com/sharedfiles/filedetails/?id=3734687754)를 별도로 설치한 상태에서 무자비의 지하철 챕터를 8인으로 테스트하며 촬영했습니다. 해당 모드는 tomaz의 [L4D1 HUD+](https://steamcommunity.com/sharedfiles/filedetails/?id=2987439394)를 기반 원본으로 안내하며, 그 원본은 Urik의 L4D1 HUD 작업을 바탕으로 합니다.
 
 **In-game HUD**를 선택하면 추가 카드에도 설치한 HUD의 디자인이 반영됩니다. 생존자 초상화와 다운 그림은 별도로 설치한 모델·초상화 애드온에 따라서도 달라집니다. 해당 HUD와 모델 자료는 이 플러그인 배포본과 별도로 사용하는 자료입니다.
 
@@ -128,7 +128,7 @@ Windows용 레프트 4 데드 2와 지원되는 Neko 설치 환경이 필요합�
 
 **L4D1 — In-game HUD 다운 표시**
 
-다운 상태의 생존자 그림과 남은 체력입니다.
+쓰러진 팀원의 초상화, 상태 표시와 남은 체력입니다.
 
 ![L4D1 In-game HUD 다운 상태 팀원 표시](docs/images/l4d1-ingame-downed.png)
 
