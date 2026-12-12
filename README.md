@@ -112,11 +112,11 @@ If a teammate is using a Neko model with suitable portrait artwork, the extra ca
 
 ### Display examples
 
-These reference screenshots use custom HUDs and Neko models. Their artwork comes from the installed add-ons and can differ from your setup. The L4D1 In-game HUD examples show version 0.1.34. The other screenshots show earlier versions. The L4D2 images are reference examples and are not separate confirmation of every state in 0.1.16.
+The examples below show extra teammate cards with custom HUDs and Neko models. The artwork depends on the add-ons you install.
 
 **Custom HUD used in the L4D1 examples**
 
-The L4D1 **In-game HUD** screenshots were captured in an eight-survivor test in No Mercy’s Subway chapter using [L4D1 Hud Only In L4D1 Official Campaigns](https://steamcommunity.com/sharedfiles/filedetails/?id=3734687754), a separately installed custom HUD. That add-on credits [L4D1 HUD+ by tomaz](https://steamcommunity.com/sharedfiles/filedetails/?id=2987439394), which builds on Urik's original L4D1 HUD.
+To get the L4D1 layout shown below, install [L4D1 Hud Only In L4D1 Official Campaigns](https://steamcommunity.com/sharedfiles/filedetails/?id=3734687754), then select **In-game HUD** in the Extra Survivor HUD menu. That add-on credits [L4D1 HUD+ by tomaz](https://steamcommunity.com/sharedfiles/filedetails/?id=2987439394), which builds on Urik's original L4D1 HUD.
 
 The extra cards reflect that installed HUD when **In-game HUD** is selected. Character portraits and downed artwork also depend on the installed model and portrait add-ons. These HUD and model assets are separate from this plugin's download.
 
@@ -137,6 +137,18 @@ Downed teammate portraits, status, and remaining health.
 The plugin's simple card appearance for teammates in their normal state.
 
 ![L4D1 normal teammate cards with Current design](docs/images/l4d1-current-design.png)
+
+**L4D2 — normal display with In-game HUD**
+
+With **In-game HUD** selected, teammate portraits and health follow the active L4D2 HUD.
+
+![L4D2 normal teammate display with In-game HUD](docs/images/l4d2-ingame-normal.png)
+
+**L4D2 — downed display with In-game HUD**
+
+The same HUD shows downed teammates’ status and remaining health.
+
+![L4D2 downed teammate display with In-game HUD](docs/images/l4d2-ingame-downed.png)
 
 **L4D2 — item icons with In-game HUD**
 

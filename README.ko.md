@@ -112,11 +112,11 @@ Windows용 레프트 4 데드 2와 지원되는 Neko 설치 환경이 필요합�
 
 ### 표시 예시
 
-아래는 커스텀 HUD와 Neko 모델을 사용하는 참고 스크린샷입니다. 그림은 설치된 애드온에서 제공하므로 사용자 환경에 따라 다르게 보일 수 있습니다. L4D1 In-game HUD 예시 두 장은 0.1.34에서 촬영했으며, 그 외 예시는 이전 버전에서 촬영했습니다. L4D2 이미지는 표시 참고용이며 0.1.16의 모든 상태를 별도로 검증했다는 뜻은 아닙니다.
+아래는 커스텀 HUD와 Neko 모델을 적용했을 때 추가 팀원 카드가 표시되는 예시입니다. 그림은 설치한 애드온에 따라 다르게 보일 수 있습니다.
 
 **L4D1 참고 화면에 사용한 커스텀 HUD**
 
-0.1.34의 L4D1 **In-game HUD** 참고 화면은 [L4D1 Hud Only In L4D1 Official Campaigns](https://steamcommunity.com/sharedfiles/filedetails/?id=3734687754)를 별도로 설치한 상태에서 무자비의 지하철 챕터를 8인으로 테스트하며 촬영했습니다. 해당 모드는 tomaz의 [L4D1 HUD+](https://steamcommunity.com/sharedfiles/filedetails/?id=2987439394)를 기반 원본으로 안내하며, 그 원본은 Urik의 L4D1 HUD 작업을 바탕으로 합니다.
+아래와 같은 레포데 1 배치를 사용하려면 [L4D1 Hud Only In L4D1 Official Campaigns](https://steamcommunity.com/sharedfiles/filedetails/?id=3734687754)를 설치하고, 추가 생존자 HUD 메뉴에서 **In-game HUD**를 선택하세요. 이 애드온은 tomaz의 [L4D1 HUD+](https://steamcommunity.com/sharedfiles/filedetails/?id=2987439394)를 기반으로 하며, 원본은 Urik의 L4D1 HUD 작업을 바탕으로 합니다.
 
 **In-game HUD**를 선택하면 추가 카드에도 설치한 HUD의 디자인이 반영됩니다. 생존자 초상화와 다운 그림은 별도로 설치한 모델·초상화 애드온에 따라서도 달라집니다. 해당 HUD와 모델 자료는 이 플러그인 배포본과 별도로 사용하는 자료입니다.
 
@@ -137,6 +137,18 @@ Windows용 레프트 4 데드 2와 지원되는 Neko 설치 환경이 필요합�
 플러그인의 간단한 카드 디자인으로 표시한 정상 상태 팀원입니다.
 
 ![L4D1 Current design 정상 상태 팀원 카드](docs/images/l4d1-current-design.png)
+
+**L4D2 — In-game HUD 정상 표시**
+
+**In-game HUD**를 적용하면 현재 레포데 2 HUD 배치에 맞춰 팀원의 초상화와 체력이 표시됩니다.
+
+![L4D2 In-game HUD 정상 상태 팀원 표시](docs/images/l4d2-ingame-normal.png)
+
+**L4D2 — In-game HUD 쓰러짐 표시**
+
+같은 HUD에서 쓰러진 팀원의 상태와 남은 체력이 표시됩니다.
+
+![L4D2 In-game HUD 쓰러짐 상태 팀원 표시](docs/images/l4d2-ingame-downed.png)
 
 **L4D2 — In-game HUD 아이템 표시**
 
